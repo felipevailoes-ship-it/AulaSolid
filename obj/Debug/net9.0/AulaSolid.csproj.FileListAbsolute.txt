@@ -12,3 +12,4 @@
 /home/ixcsoft/Documentos/AulaSolid/AulaSolid/obj/Debug/net9.0/AulaSolid.pdb
 /home/ixcsoft/Documentos/AulaSolid/AulaSolid/obj/Debug/net9.0/AulaSolid.genruntimeconfig.cache
 /home/ixcsoft/Documentos/AulaSolid/AulaSolid/obj/Debug/net9.0/ref/AulaSolid.dll
+/home/ixcsoft/Documentos/AulaSolid/AulaSolid/obj/Debug/net9.0/AulaSolid.sourcelink.json
