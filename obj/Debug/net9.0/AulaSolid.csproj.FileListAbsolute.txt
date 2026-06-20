@@ -1,0 +1,14 @@
+/home/ixcsoft/Documentos/AulaSolid/AulaSolid/bin/Debug/net9.0/AulaSolid
+/home/ixcsoft/Documentos/AulaSolid/AulaSolid/bin/Debug/net9.0/AulaSolid.deps.json
+/home/ixcsoft/Documentos/AulaSolid/AulaSolid/bin/Debug/net9.0/AulaSolid.runtimeconfig.json
+/home/ixcsoft/Documentos/AulaSolid/AulaSolid/bin/Debug/net9.0/AulaSolid.dll
+/home/ixcsoft/Documentos/AulaSolid/AulaSolid/bin/Debug/net9.0/AulaSolid.pdb
+/home/ixcsoft/Documentos/AulaSolid/AulaSolid/obj/Debug/net9.0/AulaSolid.GeneratedMSBuildEditorConfig.editorconfig
+/home/ixcsoft/Documentos/AulaSolid/AulaSolid/obj/Debug/net9.0/AulaSolid.AssemblyInfoInputs.cache
+/home/ixcsoft/Documentos/AulaSolid/AulaSolid/obj/Debug/net9.0/AulaSolid.AssemblyInfo.cs
+/home/ixcsoft/Documentos/AulaSolid/AulaSolid/obj/Debug/net9.0/AulaSolid.csproj.CoreCompileInputs.cache
+/home/ixcsoft/Documentos/AulaSolid/AulaSolid/obj/Debug/net9.0/AulaSolid.dll
+/home/ixcsoft/Documentos/AulaSolid/AulaSolid/obj/Debug/net9.0/refint/AulaSolid.dll
+/home/ixcsoft/Documentos/AulaSolid/AulaSolid/obj/Debug/net9.0/AulaSolid.pdb
+/home/ixcsoft/Documentos/AulaSolid/AulaSolid/obj/Debug/net9.0/AulaSolid.genruntimeconfig.cache
+/home/ixcsoft/Documentos/AulaSolid/AulaSolid/obj/Debug/net9.0/ref/AulaSolid.dll
